@@ -1,29 +1,29 @@
 ## Users table 
 * id 
 * password_digest
-* username
-* email
-* session_token
+* username (index)
+* email (index)
+* session_token (index)
 * timestamp
 
 ## Tasks table 
 * id
 * body
 * title
-* author_id
-* assignee_id
+* author_id (index)
+* assignee_id (person who gets assigned the task) (index)
 * due_date
-* project_id
+* project_id (index)
 
 ## Projects table 
 * id 
 * name
 * layout (?)
 * privacy (?)
-* member_id
-* team_id
-* project_manager_id
+* member_id (index)
+* team_id (index)
+* project_manager_id (index)
 
 ## Teams table 
 * company (?) (main page) 
-* members_id 
+* members_id (index)
