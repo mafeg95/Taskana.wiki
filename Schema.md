@@ -44,7 +44,7 @@
 |id   |integer   |not null, primary key   |
 |name   |string    |not null   |
 |team_id   |integer   |not null, unique, indexed   |
-|layout   |boolean   |not null   | (layout would be either list or column)
+|layout ***  |boolean   |not null   |
 |create_at   |datetime   |not null   |
 |update_at   |datetime   |not null   |
 
