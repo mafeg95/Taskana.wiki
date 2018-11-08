@@ -11,24 +11,49 @@
 |updated_at   |datetime   |not null   |
 
 
-## Tasks table 
-* id
-* body
-* title
-* author_id (index)
-* assignee_id (person who gets assigned the task) (index)
-* due_date
-* project_id (index)
+## Tasks table
+ 
+|column name   |data type   |details   |
+|-----|-----|-----|
+|id   |integer   |not null, primary key   |
+|body   |text   |not null   |
+|title   |string   |not null   |
+|author_id   |integer   |not null, indexed, unique   |
+|assignee_id   |integer   |not null, indexed, unique   |
+|due_date   |integer   |not null, indexed, unique   |
+|project_id   |integer   |not null, indexed, unique   |
+|create_at   |datetime   |not null   |
+|update_at   |datetime   |not null   |
 
-## Projects table 
-* id 
-* name
-* layout (?)
-* privacy (?)
-* member_id (index)
-* team_id (index)
-* project_manager_id (index)
+
+## Projects table
+
+|column name   |data type   |details   |
+|-----|-----|-----|
+|id   |integer   |not null, primary key   |
+|name   |string    |not null   |
+|team_id   |integer   |not null, unique, indexed   |
+|layout   |boolean   |not null   | (layout would be either list or column)
+|create_at   |datetime   |not null   |
+|update_at   |datetime   |not null   |
+
 
 ## Teams table 
-* name 
-*  (index)
+
+|column name   |data type   |details   |
+|-----|-----|-----|
+|id   |integer   |not null, primary key   |
+|name   |string   |not null   |
+|create_at   |datetime   |not null   |
+|update_at   |datetime   |not null   |
+
+
+## Team membership table 
+
+|column name   |data type   |details   |
+|-----|-----|-----|
+|id   |integer   |not null, primary key   |
+|members_id   |integer   |not null, indexed, unique   |
+|team_id   |integer   |not null, indexed, unique   |
+|create_at   |datetime   |not null   |
+|update_at   |datetime   |not null   |
