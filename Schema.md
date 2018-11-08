@@ -1,4 +1,10 @@
 ## Users table 
+
+|   	|   	|   	|   	|   	|
+|---	|---	|---	|---	|---	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
+|   	|   	|   	|   	|   	|
 * id 
 * password_digest
 * username (index)
@@ -25,5 +31,5 @@
 * project_manager_id (index)
 
 ## Teams table 
-* company (?) (main page) 
-* members_id (index)
+* name 
+*  (index)
