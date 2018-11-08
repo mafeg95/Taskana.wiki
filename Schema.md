@@ -26,6 +26,17 @@
 |update_at   |datetime   |not null   |
 
 
+## Column table
+ 
+|column name   |data type   |details   |
+|-----|-----|-----|
+|id   |integer   |not null, primary key   |
+|name   |string   |not null   |
+|task_id   |integer   |not null, indexed, unique   |
+|project_id   |integer   |not null, indexed, unique   |
+|create_at   |datetime   |not null   |
+|update_at   |datetime   |not null   |
+
 ## Projects table
 
 |column name   |data type   |details   |
