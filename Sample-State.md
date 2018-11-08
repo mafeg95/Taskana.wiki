@@ -1,28 +1,28 @@
 
     `{
-  entities: {
-    chirps: {
-      1: {
-        id: 1,
+      entities: {
+        chirps: {
+        1: {
+         id: 1,
         body: "bluebirds like blueberries",
         authorId: 11,
         likerIds: [11, 25]
-      },
-      2: {
+       },
+       2: {
         id: 2,
         body: "bluebirds also like blue potatoes",
         authorId: 25,
         likerIds: []
-      },
-      3: {
+       },
+       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
+         body: "bluebirds are more like fruit",
         authorId: 11,
         likerIds: [25]
-      }
-    },
-    users: {
-      11: {
+       }
+      },
+      users: {
+        11: {
         id: 11,
         username: "blue_macaw",
         authoredChirpIds: [1, 3],
