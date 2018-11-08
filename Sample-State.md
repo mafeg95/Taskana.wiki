@@ -66,8 +66,7 @@
            4: { 
               id: 4, 
               title: 'Pack!', 
-              body: 'Put everything in my super cool bag I charmed with an undetectable-extension 
-              charm', 
+              body: 'Put everything in my super cool bag I charmed with an undetectable-extension charm', 
               authorId: 2, 
               assigneeId: 1, 
               due_date: (don't know how to format this), 
@@ -75,8 +74,7 @@
            5: { 
               id: 5, 
               title: 'Pack!', 
-              body: 'Put everything in my super cool bag I charmed with an undetectable-extension 
-              charm', 
+              body: 'Put everything in my super cool bag I charmed with an undetectable-extension charm', 
               authorId: 2, 
               assigneeId: 3, 
               due_date: (don't know how to format this), 
