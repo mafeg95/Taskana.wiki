@@ -21,7 +21,6 @@
 |author_id   |integer   |not null, indexed, unique   |
 |assignee_id   |integer   |not null, indexed, unique   |
 |due_date   |datetime   |not null, indexed, unique   |
-|project_id   |integer   |not null, indexed, unique   |
 |column_id   |integer   |not null, indexed, unique   |
 |create_at   |datetime   |not null   |
 |update_at   |datetime   |not null   |
