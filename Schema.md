@@ -16,12 +16,12 @@
 |column name   |data type   |details   |
 |-----|-----|-----|
 |id   |integer   |not null, primary key   |
-|body   |text   |not null   |
+|body   |text   |   |
 |title   |string   |not null   |
-|author_id   |integer   |not null, indexed, unique   |
-|assignee_id   |integer   |not null, indexed, unique   |
-|due_date   |datetime   |not null, indexed, unique   |
-|column_id   |integer   |not null, indexed, unique   |
+|author_id   |integer   |not null, indexed  |
+|assignee_id   |integer   |not null, indexed   |
+|due_date   |datetime   |indexed, unique   |
+|column_id   |integer   |not null, indexed   |
 |create_at   |datetime   |not null   |
 |update_at   |datetime   |not null   |
 
